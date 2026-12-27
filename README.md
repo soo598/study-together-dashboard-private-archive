@@ -1,2 +1,9 @@
-# study-together-dashboard
-Study results dashboard — static front end only
+# 금융 PSAT 스터디 대시보드
+
+10회차 결과 조회용 정적 GitHub Pages 프런트엔드입니다.
+
+- 팀 접근 코드와 Google Apps Script 웹 앱 실행 주소로 회차별 집계를 불러옵니다.
+- 실제 정답표, 원본 폼 응답, 이름, 이메일, 개인 결과, 실제 접근 코드 또는 서버 주소를 저장하지 않습니다.
+- 연결하기 전에는 빈 상태로 표시됩니다.
+- 백엔드는 인증된 응답만 사용하고 3명 미만의 회차는 점수 및 문항별 오답률을 숨겨야 합니다.
+- 관리자가 제공하는 신뢰할 수 있는 Apps Script 실행 주소와 접근 코드만 입력하세요.
